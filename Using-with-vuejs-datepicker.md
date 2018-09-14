@@ -1,5 +1,5 @@
 
-[See this code runing on CodePen](https://codepen.io/edgardleal/pen/WgKGYL)
+[See this code runing on CodePen](http://bit.ly/2p6qzXe)
 
 ```javascript
 
